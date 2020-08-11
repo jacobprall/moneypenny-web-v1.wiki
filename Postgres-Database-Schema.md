@@ -32,8 +32,8 @@
 | amount | string |not null |
 | description | string | not null |
 | category | string | not null |
-| tags | string | not null, indexed, unique |
-| date | string | not null, indexed, unique |
+| tags | string |  |
+| date | string | not null  |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -43,7 +43,7 @@
 ## goals
 | column name     | data type | details |
 | -----------     | ----------|---------| 
-| account_id      | integer| not null, indexed, unique |
+| account_id      | integer| not null, indexed |
 | category | string |not null |
 | title | string | not null |
 | notes | string | |
@@ -68,7 +68,7 @@
 ## bills
 | column name     | data type | details |
 | -----------     | ----------|---------| 
-| name          | string| not null, indexed, unique |
+| name          | string| not null |
 | details | string |not null |
 | amount | float | not null |
 | recurring | boolean | not null |
