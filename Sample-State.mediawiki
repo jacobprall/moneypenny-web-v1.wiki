@@ -9,16 +9,16 @@ entities: {
      8: {
        id: 8,
        debit: true,
-       category: Cash,
-       label: Cash,
+       category: "Cash",
+       label: "Spending Money",
        balance: 400.00, 
        userId: 1  
      },
      9: {
        id: 9,
        debit: false,
-       category: Loans,
-       label: Student Loans,
+       category: "Loans",
+       label: "Student Loans",
        balance: 30000.00, 
        userId: 1  
      }
@@ -28,18 +28,18 @@ entities: {
       id: 6,
       accountId: 8,
       amount: 20.00,
-      description: starbucks,
-      category: Food & Drink,
-      tags: coffee,
-      notes: with friends,
+      description: "starbucks",
+      category: "Food & Drink",
+      tags: "coffee",
+      notes: "with friends",
       date: 01-01-2020
     },
     7: {
       id: 7,
       accountId: 9,
       amount: 300.00,
-      description: Loan Payment,
-      category: Credit Cards & Loans,
+      description: "Loan Payment",
+      category: "Credit Cards & Loans",
       tags: null,
       notes: null,
       date: 01-05-2020
