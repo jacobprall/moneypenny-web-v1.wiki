@@ -71,8 +71,12 @@ ui: {
   
 },
 errors: {
-  
+  login: ["Incorrect username or password"],
+  accountForm: ["Account details cannot be blank"],
+  goalForm: ["Goal details cannot be blank"],
+  transactionForm: ["Transaction details cannot be blank"],
+  billForm: ["Bill details cannot be blank"]
 },
 session: { 
-   
+   currentUserId: 1
 }
