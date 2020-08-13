@@ -21,5 +21,5 @@ A personal finance app that lets you track your accounts, transactions, goals an
 * Bills can recur
 * Bills are shown on calendar
 ### 7. Production Read Me (<1 day)
-### 8. Chart Library (Bonus)
+### 8. Charts (Bonus)
 
