@@ -2,6 +2,7 @@
 ## users
 | column name     | data type | details |
 | -----------     | ----------|---------| 
+| id           | integer | not null, unique |
 | email           | string| not null, indexed, unique |
 | fname | string |not null |
 | lname| string | not null |
@@ -14,11 +15,12 @@
 ## accounts
 | column name     | data type | details |
 | -----------     | ----------|---------| 
+| id           | integer | not null, unique |
 | debit           | boolean | not null |
-| category | string |not null |
+| account_category | string |not null |
 | label | string | not null |
 | balance | float | not null |
-| user_id | integer | not null, indexed, unique |
+| user_id | integer | not null, indexed, unique, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -28,10 +30,11 @@
 ## transactions
 | column name     | data type | details |
 | -----------     | ----------|---------| 
-| account_id           | string| not null, indexed, unique |
+| id           | integer | not null, unique |
+| account_id           | string| not null, indexed, unique, foreign key |
 | amount | string |not null |
 | description | string | not null |
-| category | string | not null |
+| transaction_category | string | not null |
 | tags | string |  |
 | date | string | not null  |
 | created_at | datetime | not null |
@@ -43,8 +46,9 @@
 ## goals
 | column name     | data type | details |
 | -----------     | ----------|---------| 
-| account_id      | integer| not null, indexed |
-| category | string |not null |
+| id           | integer | not null, unique |
+| account_id      | integer| not null, indexed, foreign key|
+| goal_category | string |not null |
 | title | string | not null |
 | notes | string | |
 | amount | integer | not null |
@@ -57,24 +61,17 @@
 
 
 
-
-
-
-
-
-
-
-
 ## bills
 | column name     | data type | details |
 | -----------     | ----------|---------| 
+| id           | integer | not null, unique |
 | name          | string| not null |
 | details | string |not null |
 | amount | float | not null |
 | recurring | boolean | not null |
 | due_date | string | not null |
 | paid | boolean | not null |
-| user_id | integer | not null, indexed |
+| user_id | integer | not null, indexed, foreign key|
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
