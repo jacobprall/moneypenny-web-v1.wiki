@@ -25,5 +25,6 @@ A personal finance app that lets you track your accounts, transactions, goals an
 *  Currency converter
 * Home loan calculator
 * FIRE calculator
+* Ideal Budget Creator
 
 
