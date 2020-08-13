@@ -27,7 +27,7 @@
       * Conditionally rendered
         * accounts_form_container component
         * transactions_form component
-    * /accounts/accountId
+    * /accounts/edit
       * Components Rendered
         * account_index_container component
         * account_show component
