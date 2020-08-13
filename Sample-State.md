@@ -1,3 +1,4 @@
+```javascript
 {
 entities: {
   user: {
@@ -80,3 +81,4 @@ errors: {
 session: { 
    currentUserId: 1
 }
+```
