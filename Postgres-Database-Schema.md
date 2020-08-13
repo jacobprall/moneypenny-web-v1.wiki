@@ -18,7 +18,7 @@
 | id           | integer | not null, unique |
 | debit           | boolean | not null |
 | account_category | string |not null |
-| institution | string |not null |
+| institution | string | not null |
 | label | string | not null |
 | balance | float | not null |
 | user_id | integer | not null, indexed, unique, foreign key |
