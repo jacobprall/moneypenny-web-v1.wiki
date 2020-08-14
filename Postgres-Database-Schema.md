@@ -10,7 +10,11 @@
 | session_token| string | not null, indexed, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
+* Associations
+  * has many accounts
+  * has many goals through accounts
+  * has many bills
+  * has many transactions through accounts
 
 ## accounts
 | column name     | data type | details |
@@ -25,7 +29,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-
+* Associations
+  * belongs to user
+  * has many transactions
+  * has many goals
 
 
 ## transactions
@@ -41,7 +48,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-
+* Associations
+  * Belongs to account
 
 
 ## goals
@@ -57,7 +65,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-
+* Associations
+  * Belongs to account
 
 
 
@@ -76,3 +85,5 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+* Associations
+  * Belongs to user
