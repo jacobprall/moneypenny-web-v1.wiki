@@ -24,7 +24,7 @@
 | institution | string | not null |
 | label | string | not null |
 | balance | float | not null |
-| user_id | integer | not null, indexed, unique, foreign key |
+| user_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
