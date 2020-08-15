@@ -2,19 +2,21 @@
 * ## Frontend
   * /
     * Components Rendered
-      * home_nav component
-      * home_hero component
-      * home_cards component
-      * footer component
+      * Splash Page Component
+        * nav_bar component
+        * splash_main
+          * splash_hero component
+          * splash_cards component
+        * footer component
     * /login
       * Components Rendered
-         * entry_page component
-         * form component
+         * login container component
+         * session form component
          * footer component
     * /signup
       * Components Rendered
-         * entry_page component
-         * form component
+         * sign up container component
+         * session form component
          * footer component
     * /accounts
       * Components Rendered
@@ -40,10 +42,13 @@
       * Components Rendered
         * goal_index component
         * goal_item component
+      * Conditionally Rendered
         * goal_form component
     * /bills
+      * Components Rendered
         * bills_index component
         * bills_item component
+      * Conditionally Rendered
         * bills_form component
 
 * Backend
