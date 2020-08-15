@@ -4,8 +4,7 @@
 | -----------     | ----------|---------| 
 | id           | integer | not null, unique |
 | email           | string| not null, indexed, unique |
-| fname | string |not null |
-| lname| string | not null |
+| p_num | string |not null, unique |
 | password_digest| string | not null |
 | session_token| string | not null, indexed, unique |
 | created_at | datetime | not null |
