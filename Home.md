@@ -1,5 +1,5 @@
 Welcome to the moneypenny wiki!
-* Live link moneypenny.pro
+* Live link (http://moneypenny.pro)
 * [MVP List](https://github.com/jacobprall/moneypenny/wiki/MVP-List)
 * [Postgres Database Schema](https://github.com/jacobprall/moneypenny/wiki/Postgres-Database-Schema)
 * [Frontend Routes](https://github.com/jacobprall/moneypenny/wiki/Frontend-Routes)
