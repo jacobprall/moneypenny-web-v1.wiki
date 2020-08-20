@@ -38,8 +38,8 @@
 | column name     | data type | details |
 | -----------     | ----------|---------| 
 | id           | integer | not null, unique |
-| account_id           | string| not null, indexed, unique, foreign key |
-| amount | string |not null |
+| account_id           | integer | not null, indexed, foreign key |
+| amount | float |not null |
 | description | string | not null |
 | transaction_category | string | not null |
 | tags | string |  |
