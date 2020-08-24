@@ -12,8 +12,8 @@ A personal finance app that lets you track your accounts, transactions, goals an
 * Net worth and category balances are calculated
 ### 4. Transactions (3 days)
 * User can create, edit and delete transactions.
-* User can search for transactions by description
-###5. Goals (3 days)
+* Doughnut chart for transactions
+### 5. Goals (3 days)
 * User can create, edit and delete goals
 * User can assign details to goals
 ### 6. Bills (3 days)
@@ -21,5 +21,5 @@ A personal finance app that lets you track your accounts, transactions, goals an
 * Bills can recur
 * Bills are shown on calendar
 ### 7. Production Read Me (<1 day)
-### 8. Charts (Bonus)
+### 8. Transaction Search
 
