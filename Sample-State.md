@@ -29,10 +29,9 @@ entities: {
       id: 6,
       accountId: 8,
       amount: 20.00,
-      description: "starbucks",
+      description: "Starbucks",
       category: "Food & Drink",
       tags: "coffee",
-      notes: "with friends",
       date: 01-01-2020
     },
     7: {
@@ -42,7 +41,6 @@ entities: {
       description: "Loan Payment",
       category: "Credit Cards & Loans",
       tags: null,
-      notes: null,
       date: 01-05-2020
     }
   },
@@ -51,9 +49,7 @@ entities: {
      id: 3,
      account_id: 8,
      category: "Travel",
-     title: "Hawaii vacation",
-     notes: "Family vacation to hawaii"
-     target_date: null
+     title: "Hawaii vacation"
   },
   bills: {
    3: {
@@ -69,7 +65,13 @@ entities: {
   }
 },
 ui: {
-  
+  modal: {
+    component: [],
+    formType: [],
+    account: [],
+    goal: [],
+    transaction: []
+  }
 },
 errors: {
   login: ["Incorrect username or password"],
@@ -79,6 +81,6 @@ errors: {
   billForm: ["Bill details cannot be blank"]
 },
 session: { 
-   currentUserId: 1
+   id: 1
 }
 ```
